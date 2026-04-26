@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<head>
+    <meta charset - "UTF-8"
+    <meta name = "viewport" content = "width= device-width, initial scale = 1.0">
+    <title> Negative Binomial Distribution</title>
+    <link rel="stylesheet" href = "style.css">
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body> 
+    <h1 style = "text-align: center"> Negative Binomial Distribution </h1>
+    <script src="https://polyfill.io"></script>
+    <p> How many cans of Coca Cola will someone buy in a year? This question can be answered by assuming that everyone has a propensity to buy, \lambda\, that follows a Poisson process. 
+        Typically, with a Poisson distribution, we have \(E[X] = \lambda\) and \(Var [X] = \lambda\). We can then assume that everyone's intrinsic propensities vary and follow a gamma distribution dictated by \[g(\lambda) = \frac{\alpha^{(r-1)}*\lambda^\alpha*e^{(-\alpha*\lambda)}}{\Gamma(r)}\]
+        Then by integrating the Poisson (prior distribution) multiplied by the gamma (posterior distribution) with respect to lambda, we arrive at probability density function for the negative binomial distribution.
+    </p>
+    <p> This distribution is incredibly powerful for a lot of count processes, such as how much of a product a consumer buys, the number of goals a soccer team scores, or the number of heart attacks among seniors.</p>
+    <img src = "nbd meme.jpeg" alt = "a meme about how everyone defaults to the normal distribtion"; style ="display:block; margin:auto; width: 50%; padding: 20x;">
+    <h2 style = "text-align: center"> 
+       <a href = "https://lejanet990.github.io/integrationbyparts/">Fun Facts About Mathematicians</a> 
+    </h2>
+    <h2 style = "text-align: center;">
+        <a href = "https://lejanet990.github.io/cayleys/">
+        Cayley's Formula Proofs</a>
+    </h2>
+</body>

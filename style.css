@@ -1,0 +1,10 @@
+.center-text{text-align: center}
+body{background-color: lightblue}
+body {
+  background-image: url("data:image/svg+xml;utf8,\
+  <svg xmlns='http://www.w3.org/2000/svg' width='200' height='100'>\
+    <text x='0' y='50' font-size='20' fill='lightblue'>NBD</text>\
+  </svg>");
+  background-repeat: repeat;
+}
+h1{color:navy}
